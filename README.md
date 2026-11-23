@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><strong><a href="https://hexascore.app" style="text-decoration: none" target="_blank">HexaScore.app</a></strong></h1>
+<h1><strong>Vukem HexaScore</strong></h1>
 
 [![CI](https://github.com/AlexGalhardo/hexascore-app/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexGalhardo/hexascore-app/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)

@@ -5,7 +5,7 @@ name: hexascore
 
 services:
   postgres:
-    image: postgres:18.6-alpine3.24
+    image: postgres:19.0-alpine3.24
     # Dev and test only: skipping fsync keeps DROP DATABASE (forced checkpoint) under the 30 s pgtest deadline when tests run in parallel.
     command: ["postgres", "-c", "fsync=off", "-c", "full_page_writes=off", "-c", "synchronous_commit=off"]
     environment:
